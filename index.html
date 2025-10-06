@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot REBEL KOMBUCHA</title>
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f3f3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+      h1 {
+        color: #2c2c2c;
+        margin-bottom: 20px;
+      }
+      df-messenger {
+        --df-messenger-bot-message: #e6f7f3;
+        --df-messenger-user-message: #d8ffd8;
+        --df-messenger-font-color: #000000;
+        --df-messenger-chat-background-color: #ffffff;
+        --df-messenger-send-icon: #009688;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>💬 Chatbot REBEL KOMBUCHA</h1>
+    <p>Escribe "hola" para comenzar la conversación.</p>
+
+    <df-messenger
+      intent="WELCOME"
+      chat-title="REBELKOMBUCHA"
+      agent-id="b71079be-88aa-4384-95d7-2bdc0444c65d"
+      language-code="es"
+    ></df-messenger>
+  </body>
+</html>
